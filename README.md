@@ -1590,7 +1590,6 @@ Signed,
 - Danil Shankovskiy ([@BeAsYit](https://github.com/BeAsYit)), CS Student, Ukraine
 - Srinadhu Preetham ([@srinadhupreetham](https://github.com/srinadhupreetham)), CSE Student,India
 - Thomas Breuss ([@tbreuss](https://github.com/tbreuss)), Software Developer, Switzerland
-- Aaron Horler ([@aghorler](https://github.com/aghorler)), Student, RMIT University, Melbourne, Australia
 - Unnikrishnan A G ([@agunnik](https://github.com/agunnik)), Student, India
 - Prashant ([@lprashant-94](https://github.com/lprashant-94)), Computer Engineer, India
 - Saurabh ([@sarkysaurabh](https://github.com/sarkysaurabh)), IT Student, India
